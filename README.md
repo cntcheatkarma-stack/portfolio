@@ -12,7 +12,7 @@ Cybersecurity analyst currently completing a B.S. in Cybersecurity at SUNY Canto
 | [gha-lint](projects/gha-lint/) | Linter for GitHub Actions workflows: unpinned actions, script injection, broad token permissions | Python, PyYAML, pytest | In progress |
 | [Weather station mesh node](projects/weather-station/) | Roof-mounted sensor node on a LoRa mesh, queried in plain English through a local LLM | Meshtastic, Python, local AI | Planning |
 | [Logic Lights](projects/logic-lights/) | Browser game for learning logic gates with randomly generated circuits | HTML, JavaScript | Complete |
-| [Statistics calculator](projects/stats-calculator/) | Menu-driven CLI for descriptive stats, confidence intervals, and correlation/regression | Python (stdlib only) | Complete |
+| [Statistics calculator](projects/stats-calculator/) | Menu-driven CLI for descriptive stats, correlation/regression, hypothesis tests (z, t, χ²), confidence intervals and critical value lookup | Python (stdlib only), pytest | v2.0 complete |
 | [Battery meter](projects/battery-meter/) | Live color-coded terminal battery meter | Python, psutil | Complete |
 
 ## Security analyses
